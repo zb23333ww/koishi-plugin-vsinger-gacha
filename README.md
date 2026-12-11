@@ -172,3 +172,7 @@ tar xf assets-videos.tar -C data/vsinger-gacha/cards
 ```
 
 **不装也能用**：卡图按需单张自动下载（约 1MB/张），图鉴直接用包内缩略图。
+
+## 添加新卡池
+
+见 [`docs/ADD-POOL.md`](docs/ADD-POOL.md)：从 act_id 到卡片、缩略图、奖励素材的完整流程。

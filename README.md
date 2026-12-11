@@ -161,8 +161,8 @@ MIT
 
 | 附件 | 大小 | 内容 |
 | --- | --- | --- |
-| [`assets-cards.tar`](https://github.com/zb23333ww/koishi-plugin-vsinger-gacha/releases/download/v1.0.0/assets-cards.tar) | 1.6 GB | 423 张官方原图（1242×1863）+ 274 张镭射版 |
-| [`assets-videos.tar`](https://github.com/zb23333ww/koishi-plugin-vsinger-gacha/releases/download/v1.0.0/assets-videos.tar) | 1.1 GB | 145 个动态卡 mp4 |
+| [`assets-cards.tar`](https://github.com/zb23333ww/koishi-plugin-vsinger-gacha/releases/download/v1.7.2/assets-cards.tar) | 1.4 GB | 442 张官方原图（1242×1863）+ 镭射版 |
+| [`assets-videos.tar`](https://github.com/zb23333ww/koishi-plugin-vsinger-gacha/releases/download/v1.7.2/assets-videos.tar) | 1.1 GB | 145 个动态卡 mp4 |
 
 解压到 `cardsDir`（默认 `data/vsinger-gacha/cards`）：
 

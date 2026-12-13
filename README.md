@@ -185,4 +185,6 @@ tar xf assets-videos.tar -C data/vsinger-gacha/cards
 - 仓库自带：`assets/thumbs`、`assets/thumbs_hi`、`assets/holo`（8 张镭射款）
 - 原图另外打包：[assets-mokko8.tar](https://github.com/zb23333ww/koishi-plugin-vsinger-gacha/releases/download/v1.7.3/assets-mokko8.tar)
   解压后把 `cards/*.png` 放进 `data/vsinger-gacha/cards/`，`holo/*.jpg` 放进 `data/vsinger-gacha/cards/holo/`
-- 3 张动态卡（赛域讯号 / 夜街奏鸣 / 琴键回响）视频不在仓库里，可用 `scripts/fetch-assets.mjs --videos` 单独拉
+- 3 张动态卡的视频（赛域讯号 / 夜街奏鸣 / 琴键回响，共 15.9MB）：
+  [assets-mokko8-videos.tar](https://github.com/zb23333ww/koishi-plugin-vsinger-gacha/releases/download/v1.7.3/assets-mokko8-videos.tar)
+  解压后把 `videos/*.mp4` 放进 `data/vsinger-gacha/videos/`

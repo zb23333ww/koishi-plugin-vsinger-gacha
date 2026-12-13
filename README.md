@@ -7,13 +7,13 @@
 [![CI](https://github.com/zb23333ww/koishi-plugin-vsinger-gacha/actions/workflows/ci.yml/badge.svg)](https://github.com/zb23333ww/koishi-plugin-vsinger-gacha/actions/workflows/ci.yml)
 [![license](https://img.shields.io/github/license/zb23333ww/koishi-plugin-vsinger-gacha?style=flat-square)](LICENSE)
 
-> 六位 VSinger 角色的 B 站收藏集抽卡插件：423 张官方卡、43 个奖池、真实概率 + 保底、镭射版、签到积分与图鉴长图。
+> 六位 VSinger 角色的 B 站收藏集抽卡插件：449 张官方卡、44 个奖池、真实概率 + 保底、镭射版、签到积分与图鉴长图。
 
 VSinger 收藏集抽卡插件（Koishi 4.x）：六位角色的官方收藏集卡池、签到积分、图鉴长图，一次性安装即可用。
 
 ## 功能
 
-- **423 张官方卡 / 43 个奖池**（含已下架奖池），按系列分组
+- **449 张官方卡 / 44 个奖池**（含已下架奖池），按系列分组
 - **三级抽取范围**：全部卡池 / 整个系列 / 单个奖池（`/卡池` 合并转发给出编号，`/换池 01` 切换）
 - **合并转发**：抽卡结果与图鉴以「群聊的聊天记录」发送（不支持时自动退回普通消息）
 - **动态卡**：抽到动态卡额外单独发 mp4

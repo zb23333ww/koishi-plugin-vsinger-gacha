@@ -176,3 +176,13 @@ tar xf assets-videos.tar -C data/vsinger-gacha/cards
 ## 添加新卡池
 
 见 [`docs/ADD-POOL.md`](docs/ADD-POOL.md)：从 act_id 到卡片、缩略图、奖励素材的完整流程。
+
+### 徵羽摩柯八周年（新，2026-12）
+
+`act_id=112860` 系列下的第三个池（前两个是墨清弦八周年生日、乐正龙牙九周年）。
+
+- 8 张卡：赛域讯号（大隐藏）· 夜街奏鸣（小隐藏）· 琴键回响（稀有）· 追光 / 星板滑行 / 诗章 / 夜行 / 虚境编码（普通）
+- 仓库自带：`assets/thumbs`、`assets/thumbs_hi`、`assets/holo`（8 张镭射款）
+- 原图另外打包：[assets-mokko8.tar](https://github.com/zb23333ww/koishi-plugin-vsinger-gacha/releases/download/v1.7.3/assets-mokko8.tar)
+  解压后把 `cards/*.png` 放进 `data/vsinger-gacha/cards/`，`holo/*.jpg` 放进 `data/vsinger-gacha/cards/holo/`
+- 3 张动态卡（赛域讯号 / 夜街奏鸣 / 琴键回响）视频不在仓库里，可用 `scripts/fetch-assets.mjs --videos` 单独拉

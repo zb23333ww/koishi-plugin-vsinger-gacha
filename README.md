@@ -188,9 +188,3 @@ tar xf assets-videos.tar -C data/vsinger-gacha/cards
 - 3 张动态卡的视频（赛域讯号 / 夜街奏鸣 / 琴键回响，共 15.9MB）：
   [assets-mokko8-videos.tar](https://github.com/zb23333ww/koishi-plugin-vsinger-gacha/releases/download/v1.7.3/assets-mokko8-videos.tar)
   解压后把 `videos/*.mp4` 放进 `data/vsinger-gacha/videos/`
-
-## 版权与免责
-
-本项目是**个人非商业项目**，与哔哩哔哩、上海禾念（Vsinger 官方）无任何隶属关系。
-卡面、视频、表情包等素材版权归哔哩哔哩及原画作者所有，仅用于本地展示与收藏记录，
-不用于销售或商业分发。完整条款见 [DISCLAIMER.md](./DISCLAIMER.md)。
